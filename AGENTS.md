@@ -63,10 +63,13 @@ antenna keepout. The shared TCXO fan-out must remain short and balanced.
 
 ## Firmware
 
-ExpressLRS target `Unified_ESP32C3_LR1121_RX`, platform `esp32-c3`, minimum
-version 3.5.0. Upload methods are UART, Wi-Fi and Betaflight passthrough. The
-authoritative GPIO, RF-switch table and power values are in
-`firmware/OpenRX Gemini LR1121.json`.
+ExpressLRS target `opendrone.rx_dual.gemini` (firmware
+`Unified_ESP32C3_LR1121_RX`, platform `esp32-c3`, minimum version 4.1.0): the
+`Generic C3 LR1121 True Diversity` layout with the board's RF switch table and
+2.4 GHz power values. Upload methods are UART, Wi-Fi and Betaflight
+passthrough. The definition lives in [OpenDrone-hw/OpenRX
+`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
+one source for all OpenRX boards; this repository keeps no copy.
 
 ## Repo
 
@@ -79,7 +82,7 @@ authoritative GPIO, RF-switch table and power values are in
 | Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Gemini.kicad_dru` |
-| Firmware target | `firmware/OpenRX Gemini LR1121.json` and `firmware/targets_entries.json` |
+| Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Parts and datasheets
 
