@@ -4,6 +4,8 @@ Open-source dual-radio, dual-band ExpressLRS receiver. An ESP32-C3 controls two
 LR1121 radio chains, each with its own U.FL antenna interface, for Gemini and
 Xrossband operation. A separate ceramic antenna serves ESP32-C3 Wi-Fi.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Architecture
 
 The ESP32-C3 (U1) runs ExpressLRS, communicates over UART0/CRSF, and controls
