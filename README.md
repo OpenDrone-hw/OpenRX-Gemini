@@ -7,13 +7,17 @@ radio chains and two U.FL antenna interfaces for Gemini and Xrossband operation.
 It passes the received channels over serial (CRSF) on its RX and TX pads to a
 controller, for example a flight controller or a vehicle or robot controller.
 
+**Not in production.** Incutec does not make this version and orders are
+closed. The design stays open source. The receivers in the shop are
+[OpenRX Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) and
+[OpenRX Mono](https://github.com/OpenDrone-hw/OpenRX-Mono).
+
 <p>
 <img src="images/front.png" width="400" alt="OpenRX Gemini front" />
 <img src="images/back.png" width="400" alt="OpenRX Gemini back" />
 </p>
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Gemini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
-[![Shop](https://img.shields.io/badge/shop-opendrone.be-ffb700)](https://opendrone.be/products/openrx)
 [![Discord](https://img.shields.io/badge/Discord-%23receivers-5865F2?logo=discord&logoColor=white)](https://discord.com/channels/1494019459822653512/1494758332903456969)
 [![Video](https://img.shields.io/badge/YouTube-How%20ExpressLRS%20Receivers%20Work-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ssmQkRkXE84)
 [![OSHWA](https://img.shields.io/badge/OSHWA-BE000033-0099b0)](https://certification.oshwa.org/be000033.html)
