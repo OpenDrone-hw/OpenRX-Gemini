@@ -87,20 +87,6 @@ one source for all OpenRX boards; this repository keeps no copy.
 | Board setup | 0.09 mm clearance and track, via 0.35 on 0.20 drill |
 | Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
-## Parts and datasheets
-
-- **Per-repository part index:** `hardware/OpenRX-Gemini.kicad_sch` and its
-  listed sub-sheets are authoritative for what this board fits. Export the
-  netlist with the command below when a script-readable board index is needed;
-  do not maintain a second hand-written BOM.
-- **Proven shared parts:**
-  `hardware/KiCad-Library/PARTS-USED.md` is the catalogue index. Its `Boards`
-  column identifies every repository using each LCSC part; filter it for
-  `OpenRX-Gemini` to get this repository's proven shared-part view.
-- **Local-only parts:** inspect `hardware/lib.pretty/` and
-  `hardware/lib.3dshapes/`, then verify supplier fields in the board
-  schematic. Do not duplicate a shared part or datasheet.
-
 ## Environment
 
 ```sh
