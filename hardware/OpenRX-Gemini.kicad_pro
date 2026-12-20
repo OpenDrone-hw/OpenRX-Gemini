@@ -786,7 +786,9 @@
     "DOC_PROTOCOL": "CRSF",
     "DOC_RATING": "5 V pad in to 3.3 V TLV75533 LDO; dual-radio sub-GHz + 2.4 GHz, up to 22 dBm/radio",
     "DOC_TAGLINE": "ExpressLRS Xrossband receiver, dual LR1121, 2× U.FL, 6-layer",
-    "DOC_VARIANT": "Dual-radio U.FL"
+    "DOC_VARIANT": "Dual-radio U.FL",
+    "REV": "rev2.2",
+    "REV_DATE": "20/12/2026"
   },
   "tuning_profiles": {
     "meta": {
