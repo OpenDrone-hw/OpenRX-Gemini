@@ -2,8 +2,7 @@ ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('FreeCAD Model'),'2;1');
 FILE_NAME(
-'/home/shack/DAS-GIT/FS-LIB/FS-Conn.pretty/U.FL_Hirose_U.FL-R-SMT-1_
-Vertical.step','2017-11-24T17:15:48',('kicad StepUp'),('ksu MCAD'),
+'U.FL_Hirose_U.FL-R-SMT-1_Vertical.step','2017-11-24T17:15:48',('kicad StepUp'),('ksu MCAD'),
   'Open CASCADE STEP processor 7.1','FreeCAD','Unknown');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;

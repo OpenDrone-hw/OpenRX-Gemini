@@ -10,7 +10,7 @@ Not in production: Incutec does not make or sell this version.
 
 The ESP32-C3 (U1) runs ExpressLRS, communicates over UART0/CRSF, and controls
 both LR1121 radios over a shared SPI bus with separate NSS, reset, busy and
-DIO1 signals. A single 32 MHz TCXO feeds both radios. Each radio has the Mono
+interrupt signals. A single 32 MHz TCXO feeds both radios. Each radio has the Mono
 RF chain: 2.4 GHz passes through a filter and RFX2401C PA/LNA; sub-GHz uses the
 LR1121 high-power output and 0900PC16J0042001E IPD; a SKY13373 selects the band
 for its U.FL. Radio 1 feeds J1 and radio 2 feeds J2. In dual-band firmware,
@@ -54,8 +54,10 @@ radio 1 remains sub-GHz and radio 2 remains 2.4 GHz.
 | GND (TP4) | GND | - | Ground |
 | BOOT / U9 | BOOT | GPIO9 | UART download mode and button |
 
-Shared SPI is SCK/MOSI/MISO on GPIO6/4/5. Radio 1 NSS/RST/BUSY/DIO1 are
-GPIO0/2/3/1; radio 2 uses GPIO7/10/8/18. The RGB LED is GPIO19 in GRB order.
+Shared SPI is SCK/MOSI/MISO on GPIO6/4/5. Radio 1 NSS/RST/BUSY/interrupt are
+GPIO0/2/3/1; radio 2 uses GPIO7/10/8/18. On both radios NSS is LR1121 pin DIO1
+and the interrupt is LR1121 DIO9, called `radio_dio1` and `radio_dio1_2` in the
+ExpressLRS layout. The RGB LED is GPIO19 in GRB order.
 
 ## Layout rules
 
@@ -105,6 +107,7 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 
 | Rev | Date | Change |
 |---|---|---|
+| rev2.2 | 2026-09-09 | Refilled zones, pointed the board at the project library, added LCSC fields for placed parts. |
 | rev2 | 2026-08-14 | Fab set re-exported. |
 | rev1 | 2026-03-23 | First released OpenRX Gemini design. |
 

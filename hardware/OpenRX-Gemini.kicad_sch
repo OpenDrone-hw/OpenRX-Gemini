@@ -594,7 +594,7 @@
 		)
 		(uuid "ffd94246-d1b0-4986-b3cb-6403af25ee7e")
 	)
-	(text "07/06/2026"
+	(text "${REV_DATE}"
 		(exclude_from_sim no)
 		(at 216.5542 193.2886 0)
 		(effects
@@ -607,7 +607,7 @@
 		)
 		(uuid "355cab77-2d3c-42f2-a51d-08b4cae5d0fb")
 	)
-	(text "2 instances of LR1121 transceiver, ESP32-C3, clock. Gemeni ELRS"
+	(text "2 instances of LR1121 transceiver, ESP32-C3, clock. Gemini ELRS"
 		(exclude_from_sim no)
 		(at 232.918 189.992 0)
 		(effects
@@ -620,9 +620,9 @@
 		)
 		(uuid "67eda747-c193-49da-b388-22d0195e5177")
 	)
-	(text "1"
+	(text "${REV}"
 		(exclude_from_sim no)
-		(at 270.9102 193.2886 0)
+		(at 270.1101 193.2886 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -630,6 +630,7 @@
 				(bold yes)
 				(color 0 0 0 1)
 			)
+			(justify left)
 		)
 		(uuid "6b928796-8354-4888-8945-ae42a9871402")
 	)
@@ -5394,5 +5395,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
