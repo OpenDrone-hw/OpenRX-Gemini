@@ -67,13 +67,8 @@ antenna keepout. The shared TCXO fan-out must remain short and balanced.
 
 ## Firmware
 
-ExpressLRS target `opendrone.rx_dual.gemini` (firmware
-`Unified_ESP32C3_LR1121_RX`, platform `esp32-c3`, minimum version 4.1.0): the
-`Generic C3 LR1121 True Diversity` layout with the board's RF switch table and
-2.4 GHz power values. Upload methods are UART, Wi-Fi and Betaflight
-passthrough. The definition lives in [OpenDrone-hw/OpenRX
-`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
-one source for all OpenRX boards; this repository keeps no copy.
+ExpressLRS target `opendrone.rx_dual.gemini`, defined in
+[OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware).
 
 ## Repo
 
@@ -82,11 +77,10 @@ one source for all OpenRX boards; this repository keeps no copy.
 | Maintainer | @bastian2001 |
 | KiCad project | `hardware/OpenRX-Gemini.kicad_pro` |
 | Root schematic | `hardware/OpenRX-Gemini.kicad_sch`; sheets `esp32-c3.kicad_sch`, `clock.kicad_sch`, and two instances of `lr1121.kicad_sch` |
-| Board | `hardware/OpenRX-Gemini.kicad_pcb`, 6 layers, 1.0 mm |
-| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
+| Board | `hardware/OpenRX-Gemini.kicad_pcb` |
+| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared`; `shared/libs/` keeps old model paths working |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Gemini.kicad_dru` |
-| Board setup | 0.09 mm clearance and track, via 0.35 on 0.20 drill |
 | Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Environment
@@ -96,8 +90,6 @@ kicad-cli sch erc hardware/OpenRX-Gemini.kicad_sch
 kicad-cli pcb drc --schematic-parity --refill-zones hardware/OpenRX-Gemini.kicad_pcb
 kicad-cli sch export netlist --format kicadsexpr -o /tmp/OpenRX-Gemini.net hardware/OpenRX-Gemini.kicad_sch
 ```
-
-This board has no board-specific scripts; any it gets go in a `tools` folder under `hardware`.
 
 ## Rules
 
@@ -110,7 +102,3 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 | rev2.2 | 2026-09-09 | Refilled zones, pointed the board at the project library, added LCSC fields for placed parts. |
 | rev2 | 2026-08-14 | Fab set re-exported. |
 | rev1 | 2026-03-23 | First released OpenRX Gemini design. |
-
-## By task
-
-- Render the board for the README: `$KPY <hardware-tooling>/hardware/kicad/render_board.py hardware/OpenRX-Gemini.kicad_pcb --outdir images`, KiCad closed.
